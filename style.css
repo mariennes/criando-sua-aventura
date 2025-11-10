@@ -1,0 +1,32 @@
+body {
+    background-color: #7fe0f8;
+    color: rgb(7, 4, 4);
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+
+button {
+    background-color: #054ea0fd;
+    color: hsl(0, 62%, 88%);
+    font-family: "Open Sans", sans-serif;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display:block;
+}
+main {
+    text-align: center;
+    max-width: 90%;
+}
+
+img {
+    max-width: 90%;
+}
